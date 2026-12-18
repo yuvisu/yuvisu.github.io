@@ -3,13 +3,13 @@ layout: page
 title: People
 slug: people
 eyebrow: People
-intro: The postdocs and students I work with, and the trainees who came before them.
+intro: The people I work with, and the trainees who came before them.
 ---
 {%- assign people = site.data.people -%}
 
 <section class="section-tight">
   <div class="container">
-    <h2 class="sub">Current trainees</h2>
+    <h2 class="sub">Current team</h2>
     <ul class="people">
       {%- for m in people.current %}
       {%- assign parts = m.name | split: " " -%}
@@ -21,8 +21,8 @@ intro: The postdocs and students I work with, and the trainees who came before t
         {%- endif %}
         <div>
           <p class="person-name">{% if m.link %}<a href="{{ m.link }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</p>
-          <p class="muted">{{ m.role }}</p>
-          <p class="muted small">{{ m.institution }} · since {{ m.since }}</p>
+          {% if m.role %}<p class="muted">{{ m.role }}</p>{% endif %}
+          <p class="muted small">{{ m.institution }}{% if m.incoming %} · joining soon{% elsif m.since %} · since {{ m.since }}{% endif %}</p>
         </div>
       </li>
       {%- endfor %}

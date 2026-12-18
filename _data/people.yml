@@ -1,5 +1,6 @@
-# Trainees, from the CV (sections/mentoring.tex). Newest first.
-# Optional fields: photo (path under /images/people/), link (personal page).
+# Team and trainees, from the CV (sections/mentoring.tex). Newest first.
+# Optional fields: role, since, photo (path under /images/people/), link (personal page),
+# incoming: true (shows "joining soon" instead of "since").
 
 current:
   - name: Zhaohui Wang
@@ -14,10 +15,19 @@ current:
     role: Ph.D. Student
     institution: Indiana University
     since: 2024
+  - name: Phaneendra Babu Gunturu
+    role: Research Assistant
+    institution: Indiana University
   - name: Shifa Bhutta
     role: Master's Student
     institution: Purdue University
     since: 2025
+  - name: Xiaotong Luo
+    institution: Indiana University
+    incoming: true
+  - name: Ye Jiang
+    institution: Indiana University
+    incoming: true
 
 former:
   - {name: Ibrahim Bhutta, role: Undergraduate Student, institution: Purdue University, years: "2025"}
