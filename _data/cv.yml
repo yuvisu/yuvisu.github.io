@@ -20,6 +20,7 @@ education:
     note: "Advisors: Dr. Chris K.W. Su and Dr. Wen-Chen Huang"
 
 awards:
+  - {when: "2026", what: "ReCARDO 2026 Research Award", where: "ReCARDO Network"}
   - {when: "2026", what: "Grand Prize Phase of the NAM Healthy Longevity Global Competition (Semi-finalist)", where: "National Academies of Sciences, Engineering, and Medicine"}
   - {when: "2025", what: "Healthy Longevity Global Competition Catalyst Award", where: "National Academies of Sciences, Engineering, and Medicine"}
   - {when: "2022", what: "IICM Ph.D. Dissertation Award", where: "Institute of Information & Computing Machinery"}
