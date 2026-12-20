@@ -11,6 +11,11 @@
         <a href="{{ l.url }}" aria-label="{{ l.label }}" title="{{ l.label }}">{% include icon.html name=l.icon %}</a>
         {%- endfor %}
       </div>
+      {%- if site.clustrmaps %}
+      <div class="visitor-map">
+        <script type="text/javascript" id="clustrmaps" src="https://clustrmaps.com/map_v2.js?d={{ site.clustrmaps }}&cl=ffffff&w=a"></script>
+      </div>
+      {%- endif %}
     </div>
   </div>
   <div class="container footer-meta muted">Updated {{ site.time | date: "%B %Y" }}</div>

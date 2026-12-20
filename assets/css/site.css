@@ -320,6 +320,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .footer-links > a { display: inline-flex; align-items: center; gap: 8px; color: var(--text-2); text-decoration: none; }
 .footer-links > a:hover { color: var(--accent); }
 .footer-meta { margin-top: 28px; font-size: 0.85rem; }
+.visitor-map { width: 160px; max-width: 100%; }
+.visitor-map img, .visitor-map canvas { max-width: 100%; height: auto; border-radius: 8px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {

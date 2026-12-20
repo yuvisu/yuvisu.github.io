@@ -40,6 +40,10 @@ nav:
 # (The YUCV build includes a phone number and pending grants; leave those out.)
 cv_pdf: /files/Yu_Huang_CV.pdf
 
+# ClustrMaps visitor map in the footer (the "d=" code from clustrmaps.com).
+# Visit history is on your clustrmaps.com dashboard. Remove this line to hide it.
+clustrmaps: SqpKdWU9TNAEkebSxitXjOQb5AMuxO8Wss1-vfsZ_6E
+
 markdown: kramdown
 kramdown:
   input: GFM
