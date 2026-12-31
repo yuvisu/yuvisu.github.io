@@ -2,7 +2,7 @@
 # (see _data/publications.json); they are listed under the theme on /research/.
 
 # Selected publications on the home page (bib keys, in display order).
-selected: [huang2024ipsrs, xiao2026hypergraph, huang2026graphad, gou2026ipsrs, huang2022spn]
+selected: [huang2024ipsrs, chen2026t2dtwin, xiao2026hypergraph, huang2026graphad, gou2026ipsrs, huang2022spn]
 
 themes:
   - id: fairness
@@ -38,7 +38,7 @@ themes:
       updated as new data arrive. I build twins from longitudinal real-world data
       to forecast outcomes, such as kidney function decline in type 2 diabetes, and
       to compare care pathways before they are tried on the patient.
-    papers: [chen2025ada399p]
+    papers: [chen2026t2dtwin, chen2025ada399p]
 
   - id: retinal-imaging
     title: Retinal imaging

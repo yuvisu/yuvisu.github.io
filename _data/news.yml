@@ -2,6 +2,9 @@
 # text is Markdown, so [links](https://...) and *italics* work.
 
 - date: Dec 2026
+  text: "[A digital twin framework for predicting kidney outcomes in type 2 diabetes using longitudinal electronic health records](https://doi.org/10.1038/s43856-026-02061-z) was published in *Communications Medicine*."
+
+- date: Dec 2026
   text: "Received a [ReCARDO 2026 Research Award](https://www.linkedin.com/posts/recardo-network_research-award-recardo-activity-7538996840755601408-6YPK) for *ReCARDO-Guided Knowledge Graphs for Harmonizing AD/ADRD Evidence and Enabling ML-Based Subphenotyping*. The program supports AD/ADRD research using real-world data."
 
 - date: Sep 2026

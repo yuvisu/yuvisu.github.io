@@ -1,12 +1,136 @@
 {
  "counts": {
-  "journal": 37,
-  "conference": 19,
+  "journal": 39,
+  "conference": 21,
   "abstract": 11,
   "preprint": 6,
-  "total": 73
+  "total": 77
  },
  "items": [
+  {
+   "key": "chen2026t2dtwin",
+   "type": "journal",
+   "year": 2026,
+   "title": "A digital twin framework for predicting kidney outcomes in type 2 diabetes using longitudinal electronic health records",
+   "authors": [
+    {
+     "name": "Hongyu Chen",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yu Huang",
+     "me": true,
+     "star": true
+    },
+    {
+     "name": "Hao Dai",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Leyang Sun",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Mei Liu",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Tamara Hannon",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jingchuan Guo",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jiang Bian",
+     "me": false,
+     "star": false
+    }
+   ],
+   "n_authors": 8,
+   "first_or_senior": true,
+   "venue": "Communications Medicine",
+   "details": "",
+   "note": "Published online 23 Dec. 2026",
+   "url": "https://doi.org/10.1038/s43856-026-02061-z"
+  },
+  {
+   "key": "tong2026flatwhite",
+   "type": "journal",
+   "year": 2026,
+   "title": "FLAT-WHITE: from target trial emulation to federated high-throughput causal machine learning using decentralized real-world data",
+   "authors": [
+    {
+     "name": "Jiayi Tong",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Lu Li",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Dazheng Zhang",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Kyra S. O'Brien",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yiwen Lu",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Qiong Wu",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Ting Zhou",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Bingyu Zhang",
+     "me": false,
+     "star": false
+    },
+    {
+     "gap": true
+    },
+    {
+     "name": "Yu Huang",
+     "me": true,
+     "star": false
+    },
+    {
+     "gap": true
+    },
+    {
+     "name": "Yong Chen",
+     "me": false,
+     "star": false
+    }
+   ],
+   "n_authors": 25,
+   "first_or_senior": false,
+   "venue": "npj Health Systems",
+   "details": "3(1), 102",
+   "note": "",
+   "url": "https://doi.org/10.1038/s44401-026-00160-6"
+  },
   {
    "key": "wu2026repurpose",
    "type": "journal",
@@ -190,7 +314,7 @@
     {
      "name": "Yu Huang",
      "me": true,
-     "star": false
+     "star": true
     }
    ],
    "n_authors": 9,
@@ -651,6 +775,55 @@
    "url": "https://doi.org/10.1093/jamiaopen/ooag060"
   },
   {
+   "key": "chang2026psnadrd",
+   "type": "conference",
+   "year": 2026,
+   "title": "Bridging Missing Domains with Graph Embeddings via Patient Similarity Networks for ADRD Analysis",
+   "authors": [
+    {
+     "name": "Tien-Yu Chang",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Phaneendra Babu Gunturu",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jiankun Wang",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yan Zhuang",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jiayu Zhou",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yu Huang",
+     "me": true,
+     "star": true
+    },
+    {
+     "name": "Jiang Bian",
+     "me": false,
+     "star": false
+    }
+   ],
+   "n_authors": 7,
+   "first_or_senior": false,
+   "venue": "American Medical Informatics Association 2026 Annual Symposium",
+   "details": "",
+   "note": "Accepted",
+   "url": null
+  },
+  {
    "key": "chen2026omop",
    "type": "conference",
    "year": 2026,
@@ -793,60 +966,20 @@
    "url": "https://arxiv.org/abs/2510.17211"
   },
   {
-   "key": "zhou2026lungrads",
+   "key": "wang2026omnibiotwinichi",
    "type": "conference",
    "year": 2026,
-   "title": "Automating Lung-RADS Categorization and Follow-Up Recommendations Using In-Context Learning With Large Language Models",
+   "title": "OmniBioTwin: A System-of-Twinned-Systems Framework for Health Digital Twins",
    "authors": [
     {
-     "name": "Tiancheng Zhou",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Aokun Chen",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Yu Hu",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Xiwei Lou",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Xing He",
+     "name": "Zhaohui Wang",
      "me": false,
      "star": false
     },
     {
      "name": "Yu Huang",
      "me": true,
-     "star": false
-    },
-    {
-     "name": "Bruno Hochhegger",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Hiren Mehta",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Mattia Prosperi",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Yi Guo",
-     "me": false,
-     "star": false
+     "star": true
     },
     {
      "name": "Jiang Bian",
@@ -854,66 +987,12 @@
      "star": false
     }
    ],
-   "n_authors": 11,
-   "first_or_senior": false,
-   "venue": "AMIA Annual Symposium Proceedings",
-   "details": "2025, 1567",
+   "n_authors": 3,
+   "first_or_senior": true,
+   "venue": "2026 IEEE 14th International Conference on Healthcare Informatics (ICHI)",
+   "details": "1646–1651",
    "note": "",
-   "url": null
-  },
-  {
-   "key": "he2026psrsehr",
-   "type": "conference",
-   "year": 2026,
-   "title": "Toward Integrating Machine Learning-powered Polysocial Risk Scores into Electronic Health Record Workflows",
-   "authors": [
-    {
-     "name": "Xing He",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Yu Huang",
-     "me": true,
-     "star": false
-    },
-    {
-     "name": "Yu Hu",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Michael Pappa",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Natacha Miller",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Megan E. Gregory",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Jingchuan Serena Guo",
-     "me": false,
-     "star": false
-    },
-    {
-     "name": "Jiang Bian",
-     "me": false,
-     "star": false
-    }
-   ],
-   "n_authors": 8,
-   "first_or_senior": false,
-   "venue": "AMIA Annual Symposium Proceedings",
-   "details": "2025, 451",
-   "note": "",
-   "url": null
+   "url": "https://doi.org/10.1109/ichi69079.2026.00266"
   },
   {
    "key": "radwan2026pt37",
@@ -1252,7 +1331,7 @@
     {
      "name": "Yu Huang",
      "me": true,
-     "star": false
+     "star": true
     },
     {
      "name": "Jiang Bian",
@@ -2013,6 +2092,129 @@
    "details": "9, e2400139",
    "note": "",
    "url": "https://doi.org/10.1200/cci.24.00139"
+  },
+  {
+   "key": "zhou2026lungrads",
+   "type": "conference",
+   "year": 2025,
+   "title": "Automating Lung-RADS Categorization and Follow-Up Recommendations Using In-Context Learning With Large Language Models",
+   "authors": [
+    {
+     "name": "Tiancheng Zhou",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Aokun Chen",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yu Hu",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Xiwei Lou",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Xing He",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yu Huang",
+     "me": true,
+     "star": false
+    },
+    {
+     "name": "Bruno Hochhegger",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Hiren Mehta",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Mattia Prosperi",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yi Guo",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jiang Bian",
+     "me": false,
+     "star": false
+    }
+   ],
+   "n_authors": 11,
+   "first_or_senior": false,
+   "venue": "AMIA Annual Symposium Proceedings",
+   "details": "2025, 1567",
+   "note": "",
+   "url": null
+  },
+  {
+   "key": "he2026psrsehr",
+   "type": "conference",
+   "year": 2025,
+   "title": "Toward Integrating Machine Learning-powered Polysocial Risk Scores into Electronic Health Record Workflows",
+   "authors": [
+    {
+     "name": "Xing He",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Yu Huang",
+     "me": true,
+     "star": false
+    },
+    {
+     "name": "Yu Hu",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Michael Pappa",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Natacha Miller",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Megan E. Gregory",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jingchuan Serena Guo",
+     "me": false,
+     "star": false
+    },
+    {
+     "name": "Jiang Bian",
+     "me": false,
+     "star": false
+    }
+   ],
+   "n_authors": 8,
+   "first_or_senior": false,
+   "venue": "AMIA Annual Symposium Proceedings",
+   "details": "2025, 451",
+   "note": "",
+   "url": null
   },
   {
    "key": "chen2025medinfo",
